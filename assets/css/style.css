@@ -1,0 +1,200 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav h1{
+    color: white;
+    padding-right: 450px;
+    font-size: 1.5rem;
+}
+nav{
+    height: 15vh;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 50px;
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding-left: 150px;
+}
+nav ul li{
+    list-style-type: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+nav ul li button{
+    padding: 15px;
+    background-color: white;
+    border: none;
+}
+nav ul li button a{
+    color: rgb(53, 52, 52);
+    font-size: 1.2rem;
+    padding: 15px;
+}
+nav ul li button i{
+    font-size: 5px;
+    
+}
+nav ul li button:hover i{
+    animation: fa-solidfa-circle 0.65s linear infinite;
+    position: relative;
+}
+@keyframes fa-solidfa-circle{
+0%, 100%{
+    transform: translateY(-10px);
+}
+50%{
+    transform: translateY(0px);
+}
+}
+nav ul .lione ul{
+    position: absolute;
+    left: 3%;
+    display: none;
+    background-color: black;
+}
+nav ul .lione:hover ul{
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    padding-top: 20px;
+}
+nav ul .lione:hover ul li img{
+    height: auto;
+    width: 100%;
+    transition:transform 0.3s ease-in-out;
+    position: relative;
+}
+ul .lione img:hover{
+    transform: translateY(-10px);
+}
+#firstli{
+    color: white;
+    width: 100%;
+    font-weight: 500;
+    line-height: 3;
+}
+
+.display-1{
+    font-size: 7rem;
+}
+
+.imgup{
+    transition:transform 0.3s ease-in-out;
+    position: relative;
+}
+.imgup:hover{
+    transform: translateY(-10px);
+}
+.row{
+    position: relative;
+    bottom: 12rem;
+}
+.color{
+    height: 310vh;
+    background-color: black;
+}
+.cardtop{
+    background-color: black;
+}
+.posimg{
+    position: relative;
+    bottom: 75px;
+    left: 80px;
+}
+.h3{
+    font-size: 3rem;
+}
+.viewbtn button{
+    padding: 15px;
+    background-color: black;
+}
+.viewbtn button i{
+    font-size: 5px;
+}
+.viewbtn button:hover i{
+    animation: fa-solidfa-circle 0.7s linear infinite;
+    position: relative;
+}
+#more{
+    text-decoration: none;
+}
+@keyframes fa-solidfa-circle{
+0%, 100%{
+    transform: translateY(-10px);
+}
+50%{
+    transform: translateY(0px);
+}
+}
+.imgup{
+    transition:transform 0.3s ease-in-out;
+    position: relative;
+}
+.imgup:hover{
+    transform: translateY(-10px);
+}
+.foota{
+    text-decoration: none;
+}
+.footh1{
+    width: 80%;
+    border-bottom: 2px solid black;
+}
+.lasti{
+    margin-left: 400px;
+    font-size: 4rem;
+    transition:transform 0.3s ease-in-out;
+}
+.lasti:hover{
+    animation: fa-solidfa-arrow-right 0.7s linear infinite;
+    position: relative;
+}
+@keyframes fa-solidfa-arrow-right{
+0%, 100%{
+    transform: translateX(20px);
+}
+50%{
+    transform: translateX(0px);
+}
+}
+.carousel {
+    background: #EEE;
+  }
+  
+.carousel-cell {
+    width: 45%;
+    height: 80vh;
+    margin-right: 70px;
+    background: #8C8;
+    border-radius: 5px;
+    
+}
+  
+/* cell number */
+  .carousel-cell:before {
+    display: block;
+    text-align: center;
+    color: white;
+  }
+
+
+
+
+
+
+
+
+
+
